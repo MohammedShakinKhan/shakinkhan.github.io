@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mohammed Shakin Khan S | Data Analyst Portfolio</title>
+<meta name="description" content="Mohammed Shakin Khan S - Data Analyst skilled in Excel, SQL, Power BI and Python. Portfolio showcasing projects, skills and certifications.">
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<!-- Tailwind CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    darkMode: 'class',
+    theme: {
+      extend: {
+        fontFamily: {
+          display: ['Poppins', 'sans-serif'],
+          body: ['Inter', 'sans-serif'],
+        },
+        colors: {
+          brand: {
+            50: '#f4f1ff',
+            100: '#ece6ff',
+            200: '#d9cfff',
+            300: '#b8a6ff',
+            400: '#9575ff',
+            500: '#7c5cff',
+            600: '#6c3ff5',
+            700: '#5a2fd6',
+            800: '#4a27ad',
+            900: '#3d2189',
+          },
+        },
+        boxShadow: {
+          soft: '0 4px 24px -4px rgba(76, 41, 173, 0.08)',
+          card: '0 2px 16px -2px rgba(76, 41, 173, 0.10)',
+        }
+      }
+    }
+  }
+</script>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="font-body bg-[#f6f5fb] dark:bg-[#0f0d1a] text-slate-700 dark:text-slate-300 transition-colors duration-300">
+
+<!-- Mobile top bar -->
+<div class="lg:hidden sticky top-0 z-40 flex items-center justify-between px-4 py-3 bg-white/90 dark:bg-[#151225]/90 backdrop-blur border-b border-slate-100 dark:border-white/5">
+  <a href="#home" class="flex items-center gap-2">
+    <span class="w-9 h-9 rounded-xl bg-brand-600 text-white flex items-center justify-center font-display font-bold">MS</span>
+    <span class="font-display font-semibold text-slate-800 dark:text-white">Shakin Khan</span>
+  </a>
+  <button id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false" class="w-10 h-10 rounded-lg flex items-center justify-center bg-brand-50 dark:bg-white/5 text-brand-600 dark:text-brand-300">
+    <i class="fa-solid fa-bars"></i>
+  </button>
+</div>
+
+<div class="flex min-h-screen">
+
+  <!-- Sidebar -->
+  <aside id="sidebar" class="fixed lg:sticky top-0 left-0 h-screen w-72 shrink-0 bg-white dark:bg-[#151225] border-r border-slate-100 dark:border-white/5 flex flex-col px-6 py-8 z-50
+    -translate-x-full lg:translate-x-0 transition-transform duration-300 ease-in-out overflow-y-auto">
+
+    <button id="closeMenu" aria-label="Close navigation menu" class="lg:hidden absolute top-4 right-4 w-8 h-8 rounded-lg flex items-center justify-center bg-slate-100 dark:bg-white/10 text-slate-500 dark:text-slate-300">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+
+    <a href="#home" class="flex items-center gap-3 mb-1">
+      <img src="profile.jpg" alt="Mohammed Shakin Khan S" class="w-11 h-11 rounded-xl object-cover object-top shadow-soft">
+      <span>
+        <span class="block font-display font-bold text-lg text-slate-800 dark:text-white leading-tight">Shakin Khan</span>
+        <span class="block text-xs text-slate-400 dark:text-slate-500">Data Analyst</span>
+      </span>
+    </a>
+
+    <nav class="mt-8 flex-1 flex flex-col gap-1" id="sideNav">
+      <a href="#home" data-nav class="nav-link active-nav flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-medium">
+        <i class="fa-solid fa-house w-5 text-center"></i> Home
+      </a>
+      <a href="#about" data-nav class="nav-link flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-medium">
+        <i class="fa-regular fa-user w-5 text-center"></i> About
+      </a>
+      <a href="#skills" data-nav class="nav-link flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-medium">
+        <i class="fa-solid fa-layer-group w-5 text-center"></i> Skills
+      </a>
+      <a href="#projects" data-nav class="nav-link flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-medium">
+        <i class="fa-regular fa-folder-open w-5 text-center"></i> Projects
+      </a>
+      <a href="#certifications" data-nav class="nav-link flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-medium">
+        <i class="fa-regular fa-circle-check w-5 text-center"></i> Certifications
+      </a>
+      <a href="resume.pdf" target="_blank" data-nav class="nav-link flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-medium">
+        <i class="fa-regular fa-file-lines w-5 text-center"></i> Resume
+      </a>
+      <a href="#contact" data-nav class="nav-link flex items-center gap-3 px-4 py-2.5 rounded-xl text-sm font-medium">
+        <i class="fa-regular fa-envelope w-5 text-center"></i> Contact
+      </a>
+    </nav>
+
+    <a href="resume.pdf" target="_blank" class="mt-4 flex items-center justify-center gap-2 rounded-xl border border-brand-200 dark:border-brand-800 text-brand-600 dark:text-brand-300 font-medium text-sm py-2.5 hover:bg-brand-50 dark:hover:bg-white/5 transition">
+      <i class="fa-solid fa-download"></i> Download Resume
+    </a>
+
+    <div class="mt-6 flex items-center justify-between">
+      <button id="themeToggle" aria-label="Toggle dark mode" class="flex items-center gap-2 text-xs font-medium text-slate-400 dark:text-slate-500">
+        <span class="w-9 h-9 rounded-full bg-slate-100 dark:bg-white/10 flex items-center justify-center">
+          <i class="fa-solid fa-sun text-amber-400 dark:hidden"></i>
+          <i class="fa-solid fa-moon text-brand-300 hidden dark:inline"></i>
+        </span>
+        <span id="themeLabel">Light Mode</span>
+      </button>
+    </div>
+
+    <p class="mt-6 text-[11px] text-slate-300 dark:text-slate-600">&copy; <span id="year"></span> Mohammed Shakin Khan S. All rights reserved.</p>
+  </aside>
+
+  <div id="overlay" class="fixed inset-0 bg-black/40 z-40 hidden lg:hidden"></div>
+
+  <!-- Main content -->
+  <main class="flex-1 px-5 sm:px-8 lg:px-10 py-8 lg:py-12 max-w-[1400px] mx-auto w-full">
+
+    <!-- Hero -->
+    <section id="home" class="scroll-mt-24 grid lg:grid-cols-2 gap-10 items-center mb-14">
+      <div>
+        <p class="text-brand-600 dark:text-brand-300 font-semibold mb-2">Hi, I'm</p>
+        <h1 class="font-display font-extrabold text-4xl sm:text-5xl text-slate-900 dark:text-white leading-tight mb-3">Mohammed Shakin Khan S</h1>
+        <p class="text-brand-600 dark:text-brand-300 font-semibold mb-4">Data Analyst &nbsp;|&nbsp; Excel &nbsp;|&nbsp; SQL &nbsp;|&nbsp; Power BI &nbsp;|&nbsp; Python</p>
+        <p class="text-slate-500 dark:text-slate-400 max-w-md mb-6 leading-relaxed">
+          Detail-oriented Data Analyst with hands-on experience in data cleaning, data validation, and report generation using Excel, SQL, and Power BI. Skilled in KPI tracking, trend analysis, and dashboard creation.
+        </p>
+        <div class="flex flex-wrap gap-3 mb-6">
+          <a href="resume.pdf" target="_blank" class="inline-flex items-center gap-2 bg-brand-600 hover:bg-brand-700 text-white font-medium text-sm px-5 py-3 rounded-xl shadow-soft transition">
+            <i class="fa-solid fa-download"></i> Download Resume
+          </a>
+          <a href="#contact" class="inline-flex items-center gap-2 border border-brand-200 dark:border-brand-800 text-brand-600 dark:text-brand-300 font-medium text-sm px-5 py-3 rounded-xl hover:bg-brand-50 dark:hover:bg-white/5 transition">
+            <i class="fa-regular fa-envelope"></i> Contact Me
+          </a>
+        </div>
+        <div class="flex items-center gap-3">
+          <span class="text-sm text-slate-400">Connect with me</span>
+          <a href="http://linkedin.com/in/mohammed-shakin-khan-s-897a49269" target="_blank" aria-label="LinkedIn" class="social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://github.com/" target="_blank" aria-label="GitHub" class="social-icon"><i class="fa-brands fa-github"></i></a>
+          <a href="mailto:jhakinkhan1@gmail.com" aria-label="Email" class="social-icon"><i class="fa-regular fa-envelope"></i></a>
+        </div>
+      </div>
+
+      <div class="relative flex justify-center">
+        <div class="absolute inset-0 bg-brand-100 dark:bg-brand-900/30 rounded-[3rem] blur-2xl opacity-60"></div>
+        <img src="profile.jpg" alt="Mohammed Shakin Khan S" class="relative w-full max-w-md h-[420px] sm:h-[480px] object-cover object-top rounded-[2.5rem] shadow-soft">
+      </div>
+    </section>
+
+    <!-- About + What I Do -->
+    <section id="about" class="scroll-mt-24 grid lg:grid-cols-2 gap-6 mb-6">
+      <div class="card p-6 sm:p-8">
+        <h2 class="section-title"><i class="fa-regular fa-user"></i> About Me</h2>
+        <div class="grid sm:grid-cols-2 gap-6 mt-5">
+          <div class="flex gap-3">
+            <span class="info-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+            <div>
+              <p class="font-semibold text-slate-800 dark:text-white text-sm">Education</p>
+              <p class="text-sm text-slate-400 mt-1 leading-relaxed">B.Tech in Information Technology<br>Mohamed Sathak Engineering College, Kilakarai<br>2021 – 2025</p>
+            </div>
+          </div>
+          <div class="flex gap-3">
+            <span class="info-icon"><i class="fa-solid fa-bullseye"></i></span>
+            <div>
+              <p class="font-semibold text-slate-800 dark:text-white text-sm">Professional Summary</p>
+              <p class="text-sm text-slate-400 mt-1 leading-relaxed">Proficient in Python and experienced working with structured datasets to ensure high data accuracy and support business decision-making.</p>
+            </div>
+          </div>
+          <div class="flex gap-3">
+            <span class="info-icon"><i class="fa-solid fa-lightbulb"></i></span>
+            <div>
+              <p class="font-semibold text-slate-800 dark:text-white text-sm">Technical Interests</p>
+              <p class="text-sm text-slate-400 mt-1 leading-relaxed">Data Analysis, KPI Tracking, Trend Analysis, Dashboard Creation, Data Visualization</p>
+            </div>
+          </div>
+          <div class="flex gap-3">
+            <span class="info-icon"><i class="fa-solid fa-heart"></i></span>
+            <div>
+              <p class="font-semibold text-slate-800 dark:text-white text-sm">Strengths</p>
+              <p class="text-sm text-slate-400 mt-1 leading-relaxed">Detail-Oriented, Quick Learner, Data Accuracy, Problem Solver</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="skills" class="scroll-mt-24 card p-6 sm:p-8">
+        <h2 class="section-title"><i class="fa-solid fa-code"></i> What I Do</h2>
+        <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 mt-5">
+          <div class="skill-chip"><i class="fa-solid fa-table-cells text-emerald-500"></i> Excel</div>
+          <div class="skill-chip"><i class="fa-solid fa-chart-column text-yellow-500"></i> Power BI</div>
+          <div class="skill-chip"><i class="fa-solid fa-chart-line text-orange-500"></i> Tableau</div>
+          <div class="skill-chip"><i class="fa-brands fa-python text-blue-400"></i> Python</div>
+          <div class="skill-chip"><i class="fa-solid fa-database text-slate-400"></i> SQL</div>
+          <div class="skill-chip"><i class="fa-solid fa-leaf text-teal-500"></i> MongoDB</div>
+          <div class="skill-chip"><i class="fa-brands fa-github text-slate-800 dark:text-white"></i> Git</div>
+          <div class="skill-chip"><i class="fa-solid fa-magnifying-glass-chart text-purple-500"></i> Trend Analysis</div>
+          <div class="skill-chip"><i class="fa-solid fa-broom text-cyan-500"></i> Data Cleaning</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects + Certifications -->
+    <section id="projects" class="scroll-mt-24 grid lg:grid-cols-[1.6fr_1fr] gap-6 mb-6">
+      <div class="card p-6 sm:p-8">
+        <div class="flex items-center justify-between mb-5">
+          <h2 class="section-title mb-0"><i class="fa-regular fa-folder-open"></i> Projects</h2>
+          <a href="#" class="text-sm font-medium text-brand-600 dark:text-brand-300 hover:underline">View All Projects <i class="fa-solid fa-arrow-right text-xs"></i></a>
+        </div>
+        <div class="grid sm:grid-cols-2 xl:grid-cols-3 gap-4">
+          <article class="project-card">
+            <div class="h-32 rounded-xl bg-gradient-to-br from-amber-400 to-orange-600 mb-3 p-3 flex flex-col justify-end">
+              <i class="fa-solid fa-truck-fast text-white/90 text-lg mb-1"></i>
+              <p class="text-white font-display font-semibold text-sm leading-tight">Supply Chain Analytics</p>
+            </div>
+            <h3 class="font-semibold text-slate-800 dark:text-white text-sm">Supply Chain Analytics Dashboard</h3>
+            <p class="text-xs text-slate-400 mt-1 mb-3 leading-relaxed">Interactive Power BI dashboards for supply chain performance, with SQL-driven KPI insights and recommendations.</p>
+            <div class="flex items-center justify-between">
+              <div class="flex gap-1.5">
+                <span class="tag">Power BI</span><span class="tag">SQL</span>
+              </div>
+              <div class="flex gap-2 text-slate-400">
+                <a href="#" aria-label="GitHub repo"><i class="fa-brands fa-github"></i></a>
+                <a href="#" aria-label="Live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="h-32 rounded-xl bg-gradient-to-br from-violet-500 to-purple-800 mb-3 p-3 flex flex-col justify-end">
+              <i class="fa-solid fa-chart-line text-white/90 text-lg mb-1"></i>
+              <p class="text-white font-display font-semibold text-sm leading-tight">Profit Prediction</p>
+            </div>
+            <h3 class="font-semibold text-slate-800 dark:text-white text-sm">Profit Analysis Using Machine Learning</h3>
+            <p class="text-xs text-slate-400 mt-1 mb-3 leading-relaxed">Regression model to predict startup profits from spending data, with Power BI visualizations and data-driven recommendations.</p>
+            <div class="flex items-center justify-between">
+              <div class="flex gap-1.5">
+                <span class="tag">Python</span><span class="tag">Power BI</span>
+              </div>
+              <div class="flex gap-2 text-slate-400">
+                <a href="#" aria-label="GitHub repo"><i class="fa-brands fa-github"></i></a>
+                <a href="#" aria-label="Live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="h-32 rounded-xl bg-gradient-to-br from-sky-500 to-blue-700 mb-3 p-3 flex flex-col justify-end">
+              <i class="fa-solid fa-notes-medical text-white/90 text-lg mb-1"></i>
+              <p class="text-white font-display font-semibold text-sm leading-tight">Medical Data History</p>
+            </div>
+            <h3 class="font-semibold text-slate-800 dark:text-white text-sm">Medical Data History Project</h3>
+            <p class="text-xs text-slate-400 mt-1 mb-3 leading-relaxed">Designed and queried a healthcare database, analyzing patient, doctor and admission records for business insights.</p>
+            <div class="flex items-center justify-between">
+              <div class="flex gap-1.5">
+                <span class="tag">SQL</span><span class="tag">MySQL</span>
+              </div>
+              <div class="flex gap-2 text-slate-400">
+                <a href="#" aria-label="GitHub repo"><i class="fa-brands fa-github"></i></a>
+                <a href="#" aria-label="Live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="h-32 rounded-xl bg-gradient-to-br from-teal-500 to-emerald-700 mb-3 p-3 flex flex-col justify-end">
+              <i class="fa-solid fa-droplet text-white/90 text-lg mb-1"></i>
+              <p class="text-white font-display font-semibold text-sm leading-tight">Diabetes Prediction</p>
+            </div>
+            <h3 class="font-semibold text-slate-800 dark:text-white text-sm">Diabetes Prediction Using Machine Learning</h3>
+            <p class="text-xs text-slate-400 mt-1 mb-3 leading-relaxed">Cleaned and preprocessed raw medical datasets, then built and evaluated predictive ML models using standard metrics.</p>
+            <div class="flex items-center justify-between">
+              <div class="flex gap-1.5">
+                <span class="tag">Python</span><span class="tag">Scikit-learn</span>
+              </div>
+              <div class="flex gap-2 text-slate-400">
+                <a href="#" aria-label="GitHub repo"><i class="fa-brands fa-github"></i></a>
+                <a href="#" aria-label="Live demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div id="certifications" class="scroll-mt-24 card p-6 sm:p-8">
+        <div class="flex items-center justify-between mb-5">
+          <h2 class="section-title mb-0"><i class="fa-regular fa-circle-check"></i> Certifications</h2>
+          <a href="#" class="text-sm font-medium text-brand-600 dark:text-brand-300 hover:underline">View All</a>
+        </div>
+        <div class="flex flex-col divide-y divide-slate-100 dark:divide-white/5">
+          <div class="cert-row">
+            <span class="info-icon"><i class="fa-regular fa-file-lines"></i></span>
+            <div class="flex-1">
+              <p class="font-semibold text-slate-800 dark:text-white text-sm">Certified Data Analyst</p>
+              <p class="text-xs text-slate-400">Datamites</p>
+            </div>
+            <span class="text-xs text-slate-400">Nov 2025 – Present</span>
+          </div>
+          <div class="cert-row">
+            <span class="info-icon"><i class="fa-regular fa-file-lines"></i></span>
+            <div class="flex-1">
+              <p class="font-semibold text-slate-800 dark:text-white text-sm">Data Analytics Job Simulation</p>
+              <p class="text-xs text-slate-400">Deloitte (Forage)</p>
+            </div>
+            <span class="text-xs text-slate-400">Mar 2026</span>
+          </div>
+          <div class="cert-row">
+            <span class="info-icon"><i class="fa-regular fa-file-lines"></i></span>
+            <div class="flex-1">
+              <p class="font-semibold text-slate-800 dark:text-white text-sm">Data Visualization Intern</p>
+              <p class="text-xs text-slate-400">Cognifyz Technologies</p>
+            </div>
+            <span class="text-xs text-slate-400">Jan – Feb 2026</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="scroll-mt-24 card p-6 sm:p-8 mb-4">
+      <h2 class="section-title"><i class="fa-regular fa-paper-plane"></i> Contact Me</h2>
+      <div class="grid lg:grid-cols-[1fr_1.4fr_0.9fr] gap-8 mt-5">
+        <div class="space-y-4">
+          <div class="flex items-center gap-3 text-sm">
+            <span class="info-icon"><i class="fa-regular fa-envelope"></i></span>
+            <a href="mailto:jhakinkhan1@gmail.com" class="hover:text-brand-600 dark:hover:text-brand-300">jhakinkhan1@gmail.com</a>
+          </div>
+          <div class="flex items-center gap-3 text-sm">
+            <span class="info-icon"><i class="fa-solid fa-phone"></i></span>
+            <span>+91 9566448326</span>
+          </div>
+          <div class="flex items-center gap-3 text-sm">
+            <span class="info-icon"><i class="fa-solid fa-location-dot"></i></span>
+            <span>Chennai, India</span>
+          </div>
+          <div class="flex items-center gap-3 text-sm">
+            <span class="info-icon"><i class="fa-brands fa-linkedin-in"></i></span>
+            <a href="http://linkedin.com/in/mohammed-shakin-khan-s-897a49269" target="_blank" class="hover:text-brand-600 dark:hover:text-brand-300">linkedin.com/in/mohammed-shakin-khan-s</a>
+          </div>
+        </div>
+
+        <form id="contactForm" class="space-y-3">
+          <div class="grid sm:grid-cols-2 gap-3">
+            <input type="text" name="name" placeholder="Your Name" required class="form-input">
+            <input type="email" name="email" placeholder="Your Email" required class="form-input">
+          </div>
+          <input type="text" name="subject" placeholder="Subject" class="form-input">
+          <textarea name="message" rows="4" placeholder="Message" required class="form-input resize-none"></textarea>
+          <button type="submit" class="inline-flex items-center gap-2 bg-brand-600 hover:bg-brand-700 text-white font-medium text-sm px-5 py-3 rounded-xl shadow-soft transition">
+            <i class="fa-solid fa-paper-plane"></i> Send Message
+          </button>
+          <p id="formStatus" class="text-xs text-slate-400 pt-1"></p>
+        </form>
+
+        <div class="hidden lg:flex items-center justify-center">
+          <div class="relative w-full aspect-square max-w-[220px]">
+            <div class="absolute inset-0 bg-brand-100 dark:bg-brand-900/30 rounded-[2rem] blur-xl opacity-60"></div>
+            <div class="relative w-full h-full rounded-[2rem] bg-white dark:bg-[#1b1730] shadow-soft flex items-center justify-center">
+              <i class="fa-regular fa-paper-plane text-5xl text-brand-500"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="text-center text-xs text-slate-400 py-6">
+      &copy; <span id="yearFooter"></span> Mohammed Shakin Khan S. Built with HTML, Tailwind CSS &amp; JavaScript.
+    </footer>
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
